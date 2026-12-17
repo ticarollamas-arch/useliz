@@ -1,0 +1,6 @@
+CyberHuntLab orchestrator (this package): AGPL-3.0.
+ARTEX - https://github.com/BaaRai/ARTEX - AGPL-3.0 - not included; cloned at setup.
+Strix - https://github.com/usestrix/strix - Apache-2.0 - not included; installed separately.
+No upstream source code is copied in this package. Each tool keeps its own license.
+If you modify ARTEX and offer it over a network, AGPL-3.0 requires publishing
+the corresponding source. Keep Apache-2.0 notices for Strix. Not legal advice.

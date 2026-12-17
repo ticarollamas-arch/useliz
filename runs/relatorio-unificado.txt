@@ -1,0 +1,5 @@
+CyberHuntLab ARTEX+Strix - relatorio unificado (deduplicado por hash)
+NAO e prova de vulnerabilidade: valide cada item com PoC e escopo autorizado.
+
+[08c57938b470] (runs/a.txt)
+Finding X repetido com detalhe suficiente aqui.

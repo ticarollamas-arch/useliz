@@ -1,0 +1,12 @@
+# Painel de status do ORQUESTRADOR apenas.
+# O ARTEX sobe pelo compose dele: python3 cyberhunt.py artex-up
+# O Strix e CLI no host (precisa do Docker do host): strix --target ...
+services:
+  status:
+    image: python:3.12-alpine
+    working_dir: /app
+    volumes:
+      - ./:/app:ro
+    command: ["python3","-m","http.server","8790","--directory","/app/runs"]
+    ports:
+      - "127.0.0.1:8790:8790"
